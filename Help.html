@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help | Euphony</title>
+  <meta name="description" content="Answers about playing music, accounts and plans, and a way to contact Euphony.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/euphony.css">
+</head>
+<body>
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="wrap page-head"><h1>How can we help?</h1><div style="max-width:520px;margin-top:24px"><label class="sr" for="faq-search">Search help</label><input id="faq-search" type="search" placeholder="Search help, for example equaliser"></div></section>
+    <section class="wrap faq" style="padding-bottom:84px">
+      <details open><summary>Can I listen without an account?</summary><p>Yes. Choose "Stay on site" on the login page, or open the player directly. Your playlists and favourites are saved in your browser.</p></details>
+      <details><summary>How do I play my own songs?</summary><p>Open the player, go to Offline Vault and choose "Add songs from this device". Files stay in your browser and are never uploaded. Clearing your browser's site data removes them.</p></details>
+      <details><summary>How do I make a playlist?</summary><p>In Library, choose Create Playlist and name it. Then open the menu beside any song and choose "Add to playlist".</p></details>
+      <details><summary>How do I change the queue?</summary><p>Open the player and drag the handle beside a song. With a keyboard, focus the handle and press the up or down arrow.</p></details>
+      <details><summary>What can I ask Lumi?</summary><p>Try "play something chill", "play Timeless", "volume 40", "shuffle", "repeat this song", "like this" or "what's playing?". Speaking works in browsers with speech recognition, such as Chrome and Edge.</p></details>
+      <details><summary>Where is the equaliser?</summary><p>Open the player and use the sliders button in the top corner. You will find presets and five bands.</p></details>
+      <details><summary>Are there keyboard shortcuts?</summary><p>Yes. Space plays and pauses, N and P change song, the left and right arrows move five seconds, M mutes and L adds a favourite.</p></details>
+      <details><summary>How do I switch between light and dark?</summary><p>Use the sun or moon button at the top of the website, or Theme in your Profile.</p></details>
+      <details><summary>Why can't I log in on another device?</summary><p>Accounts are currently stored in the browser where they were created, so they don't carry over to other devices.</p></details>
+      <p id="faq-none" hidden style="padding:20px 0;color:var(--muted)">No answers match that. Send us a message below.</p>
+    </section>
+    <section class="section tint" id="contact"><div class="wrap split" style="align-items:start"><div><h2>Send a message</h2><p class="lead" style="margin-top:14px">Tell us what happened and which browser you use, and we can help faster.</p></div>
+      <form data-form="contact" data-done="Message sent. Thank you."><div class="field"><label for="nm">Name</label><input id="nm" name="name" autocomplete="name" required></div><div class="field"><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" required></div><div class="field"><label for="tp">Topic</label><select id="tp" name="topic"><option>Player help</option><option>Account or plan</option><option>Artists</option><option>Developers</option><option>Advertising</option><option>Investors</option><option>Vendors</option><option>Something else</option></select></div><div class="field"><label for="ms">Message</label><textarea id="ms" name="message" required></textarea></div><button class="btn" type="submit">Send message</button><p class="form-msg" role="status"></p></form></div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

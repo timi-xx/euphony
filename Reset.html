@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reset password | Euphony</title>
+  <meta name="description" content="Choose a new Euphony password.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/euphony.css">
+</head>
+<body>
+  <div class="auth"><div class="auth-art" aria-hidden="true"><img src="assets/img/logo.png" alt=""></div>
+    <main class="auth-main" id="main"><div class="auth-top"><a class="brand" href="Euphony.html"><img src="assets/img/logo-128.png" alt="" width="40" height="40"><span>Euphony</span></a><button class="round" data-theme-toggle type="button"></button></div>
+      <div class="auth-box"><h1>Reset your password</h1><p>Accounts are kept in this browser, so you can set a new password right here.</p>
+        <form id="reset-form">
+          <div class="field"><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="pw">New password</label><div class="pw"><input id="pw" name="password" type="password" autocomplete="new-password" minlength="8" aria-describedby="pwh" required><button type="button" aria-label="Show password">Show</button></div><small id="pwh">At least 8 characters</small></div>
+          <div class="field"><label for="pc">Confirm new password</label><input id="pc" name="confirm" type="password" autocomplete="new-password" required></div>
+          <button class="btn wide" type="submit">Change password</button><p class="form-msg" role="alert"></p>
+        </form><p class="auth-foot"><a class="link" href="Login.html">Back to login</a></p></div>
+    </main></div>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

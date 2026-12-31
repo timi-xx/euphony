@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Euphony player</title>
+  <meta name="description" content="Euphony, your personal soundstage: browse, play and organise your music.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/euphony.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body class="app">
+  <aside class="side" id="side"></aside>
+  <main id="view" tabindex="-1"><noscript>The Euphony player needs JavaScript.</noscript></main>
+  <section class="now-bar" id="bar" aria-label="Now playing"></section>
+  <nav class="tabs" id="tabs" aria-label="Main"></nav>
+  <dialog class="sheet" id="sheet"></dialog>
+  <input type="file" id="files" accept="audio/*" multiple hidden>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/engine.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
