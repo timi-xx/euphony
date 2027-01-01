@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   const { icon, esc, auth, say } = UI, CFG = window.EUPHONY, $ = s => document.querySelector(s);
-  const money = n => CFG.currency + n;
+  const money = n => CFG.currency + n.toFixed(2);
 
   /* ---------- Plans: <div data-plans></div>, prices from config.js ---------- */
   const slot = $("[data-plans]");
